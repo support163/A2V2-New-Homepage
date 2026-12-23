@@ -7,6 +7,7 @@ import HrtFAQ from '@/components/hrt/HrtFAQ'
 import CtaBanner from '@/components/CtaBanner'
 import { APP_URL, CHAT_EMBED_URL, DEMO_BOOKING_URL } from '@/lib/constants'
 import { TrendingDown, EyeOff, Gauge, MessageSquare, Activity, Brain, RefreshCw, Plug, Settings, Zap, ShieldCheck, Shield, Lock, Server } from 'lucide-react'
+import Button from '@/components/Button'
 
 const CALENDLY_LINK = DEMO_BOOKING_URL
 
@@ -182,22 +183,21 @@ export default function HrtClinicsPage() {
 
               {/* CTA buttons */}
               <div className="mt-8 md:mt-6 flex items-center justify-center lg:justify-start gap-4 flex-wrap">
-                <a
+                <Button
                   href={`${APP_URL}/signin`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-primary text-white text-btn font-medium px-btn-x py-btn-y rounded-btn hover:bg-blue-700 transition-colors"
                 >
                   Try For Free
-                </a>
-                <a
+                </Button>
+                <Button
+                  variant="secondary"
                   href={CALENDLY_LINK}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-background text-text-primary text-btn font-medium px-btn-x py-btn-y rounded-btn border border-text-primary hover:bg-gray-50 transition-colors"
                 >
                   See a Demo
-                </a>
+                </Button>
               </div>
 
               {/* Trust bar */}
@@ -504,14 +504,13 @@ export default function HrtClinicsPage() {
             </div>
 
             <div className="mt-10">
-              <a
+              <Button
                 href={CALENDLY_LINK}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-primary text-white text-btn font-medium px-btn-x py-btn-y rounded-btn hover:bg-blue-700 transition-colors"
               >
                 Calculate My Clinic&apos;s ROI
-              </a>
+              </Button>
             </div>
           </div>
         </div>

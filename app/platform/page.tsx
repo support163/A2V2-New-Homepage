@@ -13,6 +13,7 @@ import {
 import TestHomepage2Footer from '@/components/TestHomepage2Footer'
 import TestHomepage2HeroDashboard from '@/components/TestHomepage2HeroDashboard'
 import { DEMO_BOOKING_URL, SIGN_IN_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 const H = "'Helvetica Neue', Helvetica, Arial, sans-serif"
 const I = "'Inter', sans-serif"
@@ -151,22 +152,17 @@ function SectionHeading({ title, subtitle }: { title: string; subtitle: string }
 function Buttons() {
   return (
     <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 24 }}>
-      <a
+      <Button
         href={DEMO_BOOKING_URL}
-        style={{ display: 'inline-flex', alignItems: 'center', background: '#0F0E0D', color: '#fff', fontFamily: I, fontWeight: 500, fontSize: 14, padding: '10px 24px', borderRadius: 999, textDecoration: 'none', transition: 'opacity 150ms' }}
-        onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-        onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
       >
         Book a Demo
-      </a>
-      <a
+      </Button>
+      <Button
+        variant="secondary"
         href={SIGN_IN_URL}
-        style={{ display: 'inline-flex', alignItems: 'center', color: '#0F0E0D', fontFamily: I, fontWeight: 500, fontSize: 14, padding: '10px 24px', borderRadius: 999, textDecoration: 'none', border: '1px solid rgba(0,0,0,0.18)', background: 'transparent', transition: 'background 150ms' }}
-        onMouseEnter={e => (e.currentTarget.style.background = 'rgba(0,0,0,0.04)')}
-        onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}
       >
         Get Started
-      </a>
+      </Button>
     </div>
   )
 }
@@ -696,22 +692,17 @@ export default function PlatformPage() {
                 Book a demo and we'll walk you through everything A2V2 is designed to do for your clinic.
               </p>
               <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginTop: 32 }}>
-                <a
+                <Button
                   href={DEMO_BOOKING_URL}
-                  style={{ display: 'inline-flex', alignItems: 'center', background: '#0F0E0D', color: '#fff', fontFamily: I, fontWeight: 500, fontSize: 15, padding: '12px 32px', borderRadius: 999, textDecoration: 'none', transition: 'opacity 150ms' }}
-                  onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-                  onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                 >
                   Book a Demo
-                </a>
-                <a
+                </Button>
+                <Button
+                  variant="secondary"
                   href={SIGN_IN_URL}
-                  style={{ display: 'inline-flex', alignItems: 'center', color: '#0F0E0D', fontFamily: I, fontWeight: 500, fontSize: 15, padding: '12px 32px', borderRadius: 999, textDecoration: 'none', border: '1px solid rgba(0,0,0,0.18)', background: 'transparent', transition: 'background 150ms' }}
-                  onMouseEnter={e => (e.currentTarget.style.background = 'rgba(0,0,0,0.04)')}
-                  onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}
                 >
                   Get Started
-                </a>
+                </Button>
               </div>
             </div>
           </FadeIn>

@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { getRelatedPosts } from '@/lib/blog-posts'
 import CtaSection from '@/app/Test-Website/components/CtaSection'
 import { DEMO_BOOKING_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 const CURRENT_HREF = '/blog/revenue-loss-patient-drop-off-calculator'
 const relatedPosts = getRelatedPosts(CURRENT_HREF)
@@ -514,13 +515,12 @@ export default function RevenueDropOffBlogPost() {
             <p className="text-base mb-6" style={{ color: 'rgba(255,255,255,0.6)', maxWidth: 420, margin: '0 auto 1.5rem' }}>
               Plug in your patient count, average patient value, and see how much revenue you could recover with AI-powered retention.
             </p>
-            <Link
+            <Button
+              tone="dark"
               href="/roi-calculator"
-              className="inline-block rounded-full px-8 py-3 text-base font-semibold transition-opacity hover:opacity-90"
-              style={{ background: '#ffffff', color: '#000000' }}
             >
               Open the Calculator
-            </Link>
+            </Button>
             <p className="text-sm mt-3" style={{ color: 'rgba(255,255,255,0.4)' }}>
               Free. No sign-up required. Takes 60 seconds.
             </p>

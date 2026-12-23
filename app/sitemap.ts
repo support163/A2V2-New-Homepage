@@ -22,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/features/patient-crm`,            lastModified: '2026-07-09', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/features/ai-agents`,              lastModified: '2026-07-09', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/features/scheduling`,             lastModified: '2026-07-10', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/features/blood-labs`,             lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/features/prescriptions`,          lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/features/pay-for-access`,         lastModified: '2026-06-17', changeFrequency: 'monthly', priority: 0.6 },
     { url: `${BASE}/features/patient-messaging`,      lastModified: '2026-07-15', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/features/ehr-data`,              lastModified: '2026-07-15', changeFrequency: 'monthly', priority: 0.8 },

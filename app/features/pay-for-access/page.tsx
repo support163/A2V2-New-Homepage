@@ -9,23 +9,10 @@ import {
 } from 'lucide-react'
 import TestHomepage2Footer from '@/components/TestHomepage2Footer'
 import { DEMO_BOOKING_URL, SIGN_IN_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 const H = "'Helvetica Neue', Helvetica, Arial, sans-serif"
 const I = "'Inter', sans-serif"
-
-const btnBlack: React.CSSProperties = {
-  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-  background: '#0F0E0D', color: '#ffffff', fontSize: 14, fontWeight: 500,
-  fontFamily: I, padding: '10px 20px', borderRadius: 8, textDecoration: 'none',
-  letterSpacing: '-0.2px', transition: 'opacity 200ms ease',
-}
-
-const btnGhost: React.CSSProperties = {
-  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-  background: 'transparent', color: '#0F0E0D', fontSize: 14, fontWeight: 500,
-  fontFamily: I, padding: '10px 20px', borderRadius: 8, border: '1px solid #0F0E0D',
-  textDecoration: 'none', letterSpacing: '-0.2px', transition: 'opacity 200ms ease',
-}
 
 function FadeIn({
   children, delay = 0, className = '', style = {},
@@ -452,24 +439,19 @@ export default function PayForAccessPage() {
                   Pay For Access lets healthcare experts sell their content and answer their audience&apos;s questions through HIPAA-compliant infrastructure. Build authority and revenue without the compliance risk of generic creator tools.
                 </p>
                 <div style={{ display: 'flex', gap: 12, marginTop: 24, flexWrap: 'wrap' }}>
-                  <a
+                  <Button
                     href={SIGN_IN_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={btnBlack}
-                    onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-                    onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                   >
                     Get Started
-                  </a>
-                  <a
+                  </Button>
+                  <Button
+                    variant="secondary"
                     href={DEMO_BOOKING_URL}
-                    style={btnGhost}
-                    onMouseEnter={e => (e.currentTarget.style.opacity = '0.65')}
-                    onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                   >
                     Book a Demo
-                  </a>
+                  </Button>
                 </div>
               </div>
             </div>
@@ -662,24 +644,19 @@ export default function PayForAccessPage() {
                 Start selling your content and answering your audience the HIPAA-safe way.
               </p>
               <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-                <a
+                <Button
                   href={SIGN_IN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={btnBlack}
-                  onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-                  onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                 >
                   Get Started
-                </a>
-                <a
+                </Button>
+                <Button
+                  variant="secondary"
                   href={DEMO_BOOKING_URL}
-                  style={btnGhost}
-                  onMouseEnter={e => (e.currentTarget.style.opacity = '0.65')}
-                  onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                 >
                   Book a Demo
-                </a>
+                </Button>
               </div>
             </div>
           </FadeIn>

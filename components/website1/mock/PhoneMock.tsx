@@ -7,7 +7,8 @@ import { BRAND_NAME, BrandMark } from './parts'
 const SLIDES = 5
 
 /** Reference phone screen (.ph / .ph-s) drawn as a phone frame, with the auto-advancing slides. */
-export default function PhoneMock() {
+/** `hideNames` drops the sample people (provider, patient, initials). Off by default. */
+export default function PhoneMock({ hideNames = false }: { hideNames?: boolean }) {
   const [cur, setCur] = useState(0)
   const hover = useRef(false)
 
@@ -27,7 +28,7 @@ export default function PhoneMock() {
       <div className="ph-s">
         <span className="ph-isl" />
         <div className="ph-st"><span>9:41</span><span className="ph-bat"><i /></span></div>
-        <div className="ph-br"><BrandMark /><span>{BRAND_NAME}</span><i>JD</i></div>
+        <div className="ph-br"><BrandMark /><span>{BRAND_NAME}</span>{!hideNames && <i>JD</i>}</div>
 
         <div className="sl-wrap">
           {/* 1. My plan with fasting glucose trend */}
@@ -76,7 +77,7 @@ export default function PhoneMock() {
 
           {/* 3. Care plan */}
           <div className={cls(2)}>
-            <div className="ph-h">Care Plan<small>90-day metabolic reset · Dr. Reyes</small></div>
+            <div className="ph-h">Care Plan<small>90-day metabolic reset{!hideNames && ' · Dr. Reyes'}</small></div>
             <div className="ph-c">
               <div className="ph-p done"><b /><span>Phase 1 · Reset<small>Days 1 to 30 · complete</small></span></div>
               <div className="ph-p now"><b>2</b><span>Phase 2 · Rebuild<small>Day 34 · in progress</small><i className="ph-bar"><i /></i></span></div>
@@ -85,7 +86,7 @@ export default function PhoneMock() {
             <div className="ph-c">
               <div className="ph-t">Why this plan</div>
               <p className="ph-q">“Your labs show early insulin resistance. Steady sleep and daily movement will help most.”</p>
-              <div className="ph-sig">Dr. Reyes</div>
+              <div className="ph-sig">{hideNames ? 'Your care team' : 'Dr. Reyes'}</div>
             </div>
           </div>
 
@@ -99,14 +100,14 @@ export default function PhoneMock() {
               <div className="ph-i on">Book follow-up visit<em>Done</em></div>
               <div className="ph-i on">Sign consent form<em>Done</em></div>
             </div>
-            <div className="ph-c ph-up"><i>18</i><span>Follow-up, Dr. Reyes<small>Tue · 10:30 AM</small></span></div>
+            <div className="ph-c ph-up"><i>18</i><span>{hideNames ? 'Follow-up visit' : 'Follow-up, Dr. Reyes'}<small>Tue · 10:30 AM</small></span></div>
           </div>
 
           {/* 5. Patient agent */}
           <div className={cls(4)}>
             <div className="ph-h">Patient Agent<small>Keeping an eye on your plan with you</small></div>
             <div className="ph-c ph-ag"><b>86%</b><span>adherence<small>this month</small></span><em className="ok">On track</em></div>
-            <div className="ph-m">You walked 6 of 7 days, and your fasting glucose is down 9 points. Nice work, John.</div>
+            <div className="ph-m">You walked 6 of 7 days, and your fasting glucose is down 9 points. Nice work{!hideNames && ', John'}.</div>
             <div className="ph-m">Lights out slipped twice this week. Want a reminder at 10:00 PM?</div>
             <div className="ph-btns"><span className="pri">Yes, remind me</span><span>Not now</span></div>
           </div>

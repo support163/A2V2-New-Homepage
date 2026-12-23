@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { SIGN_IN_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 export default function CtaSection({
   heading,
@@ -28,15 +29,14 @@ export default function CtaSection({
           {subtitle ?? 'AI-powered engagement for healthcare and creators. Get started in minutes.'}
         </p>
         <div className="mt-8">
-          <a
+          <Button
+            tone="dark"
             href={SIGN_IN_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full px-8 py-3 text-sm font-semibold transition-opacity hover:opacity-90"
-            style={{ background: '#ffffff', color: '#0F0E0D' }}
           >
             Get Started
-          </a>
+          </Button>
         </div>
       </div>
 

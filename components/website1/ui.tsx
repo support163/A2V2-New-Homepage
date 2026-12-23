@@ -2,6 +2,7 @@ import Image from 'next/image'
 import type { CSSProperties, ReactNode } from 'react'
 import type { LucideIcon } from 'lucide-react'
 import { SIGN_IN_URL, DEMO_BOOKING_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 export const HELV = "'Helvetica Neue', Helvetica, Arial, sans-serif"
 export const INTER = "'Inter', sans-serif"
@@ -50,35 +51,15 @@ export function Subtext({ children, center = false, max = 560 }: { children: Rea
   )
 }
 
-const btnBase: CSSProperties = {
-  padding: '12px 24px',
-  textDecoration: 'none',
-  fontFamily: INTER,
-  fontWeight: 500,
-}
-
 export function PrimaryButton({ children = 'Book a Demo', href = DEMO_BOOKING_URL }: { children?: ReactNode; href?: string }) {
-  return (
-    <a
-      href={href}
-      className="text-sm rounded-lg transition-opacity hover:opacity-80 flex items-center justify-center text-center"
-      style={{ ...btnBase, background: INK, color: '#fff' }}
-    >
-      {children}
-    </a>
-  )
+  return <Button href={href}>{children}</Button>
 }
 
 export function GhostButton({ children = 'Get Started', href = SIGN_IN_URL, external = false }: { children?: ReactNode; href?: string; external?: boolean }) {
   return (
-    <a
-      href={href}
-      {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
-      className="text-sm rounded-lg transition-opacity hover:opacity-70 flex items-center justify-center text-center"
-      style={{ ...btnBase, border: `1px solid ${INK}`, color: INK, background: 'transparent' }}
-    >
+    <Button variant="secondary" href={href} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
       {children}
-    </a>
+    </Button>
   )
 }
 

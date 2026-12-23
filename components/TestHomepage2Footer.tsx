@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { DEMO_BOOKING_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 const socialLinks = [
   { href: 'https://x.com/A2V2_Ai', icon: '/icons/icon-x.svg', label: 'X' },
@@ -43,17 +44,14 @@ export default function TestHomepage2Footer() {
             >
               HIPAA-compliant AI agents that manage the full patient lifecycle for your clinic. From intake to retention, your team stays in control.
             </p>
-            <a
+            <Button
+              icon="right"
               href={DEMO_BOOKING_URL}
-              className="mt-6 inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-medium transition-opacity hover:opacity-90"
-              style={{
-                background: '#0F0E0D',
-                color: '#ffffff',
-              }}
+              className="mt-6"
             >
               Book a Demo
               <ArrowRight size={16} color="#ffffff" />
-            </a>
+            </Button>
           </div>
 
           {/* Right columns wrapper */}
