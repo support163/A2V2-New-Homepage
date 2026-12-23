@@ -9,23 +9,10 @@ import {
 import TestHomepage2Footer from '@/components/TestHomepage2Footer'
 import TestHomepage2HeroDashboard from '@/components/TestHomepage2HeroDashboard'
 import { DEMO_BOOKING_URL, SIGN_IN_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 const H = "'Helvetica Neue', Helvetica, Arial, sans-serif"
 const I = "'Inter', sans-serif"
-
-const btnBlack: React.CSSProperties = {
-  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-  background: '#0F0E0D', color: '#ffffff', fontSize: 14, fontWeight: 500,
-  fontFamily: I, padding: '10px 20px', borderRadius: 8, textDecoration: 'none',
-  letterSpacing: '-0.2px', transition: 'opacity 200ms ease',
-}
-
-const btnGhost: React.CSSProperties = {
-  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-  background: 'transparent', color: '#0F0E0D', fontSize: 14, fontWeight: 500,
-  fontFamily: I, padding: '10px 20px', borderRadius: 8, border: '1px solid #0F0E0D',
-  textDecoration: 'none', letterSpacing: '-0.2px', transition: 'opacity 200ms ease',
-}
 
 function FadeIn({
   children, delay = 0, className = '', style = {},
@@ -253,22 +240,17 @@ export default function CustomDashboardPage() {
                   We design and build a HIPAA-compliant dashboard tailored to your specialty, your protocols, and the way your team actually works. Bespoke today, with faster self-serve onboarding coming soon.
                 </p>
                 <div style={{ display: 'flex', gap: 12, marginTop: 24, flexWrap: 'wrap' }}>
-                  <a
+                  <Button
                     href={DEMO_BOOKING_URL}
-                    style={btnBlack}
-                    onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-                    onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                   >
                     Book a Demo
-                  </a>
-                  <a
+                  </Button>
+                  <Button
+                    variant="secondary"
                     href="#how-it-works"
-                    style={btnGhost}
-                    onMouseEnter={e => (e.currentTarget.style.opacity = '0.65')}
-                    onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                   >
                     See how it works
-                  </a>
+                  </Button>
                 </div>
               </div>
             </div>
@@ -483,22 +465,17 @@ export default function CustomDashboardPage() {
               Book a demo and we&apos;ll scope a custom dashboard tailored to your practice.
             </p>
             <div style={{ display: 'flex', gap: 12, marginTop: 32, justifyContent: 'center', flexWrap: 'wrap' }}>
-              <a
+              <Button
                 href={DEMO_BOOKING_URL}
-                style={btnBlack}
-                onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-                onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
               >
                 Book a Demo
-              </a>
-              <a
+              </Button>
+              <Button
+                variant="secondary"
                 href={SIGN_IN_URL}
-                style={btnGhost}
-                onMouseEnter={e => (e.currentTarget.style.opacity = '0.65')}
-                onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
               >
                 Get Started
-              </a>
+              </Button>
             </div>
           </FadeIn>
         </div>

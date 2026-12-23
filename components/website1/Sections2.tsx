@@ -95,7 +95,8 @@ export function PortalSection() {
 
 /* ───────────────────────── Final CTA ───────────────────────── */
 
-export function FinalCta() {
+/** `disclaimer` shows the small medical-advice note under the buttons. On by default. */
+export function FinalCta({ disclaimer = true }: { disclaimer?: boolean }) {
   return (
     <section className="w-full" style={{ background: '#fff' }}>
       <Reveal>
@@ -110,9 +111,11 @@ export function FinalCta() {
             <PrimaryButton>Book a Demo</PrimaryButton>
             <GhostButton external>Get Started</GhostButton>
           </div>
-          <p className="mx-auto mt-10" style={{ fontFamily: INTER, fontSize: 12, color: MUTED, maxWidth: 640 }}>
-            A2V2 provides software for clinics and does not provide medical advice. Clinical decisions are made by the clinic&apos;s providers.
-          </p>
+          {disclaimer && (
+            <p className="mx-auto mt-10" style={{ fontFamily: INTER, fontSize: 12, color: MUTED, maxWidth: 640 }}>
+              A2V2 provides software for clinics and does not provide medical advice. Clinical decisions are made by the clinic&apos;s providers.
+            </p>
+          )}
         </div>
       </Reveal>
     </section>

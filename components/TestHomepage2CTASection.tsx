@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { SIGN_IN_URL, DEMO_BOOKING_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 export default function TestHomepage2CTASection() {
   const [visible, setVisible] = useState(false)
@@ -65,37 +66,19 @@ export default function TestHomepage2CTASection() {
           </p>
 
           <div className="flex flex-wrap gap-3 justify-center mt-8">
-            <a
+            <Button
               href={SIGN_IN_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm rounded-lg transition-opacity hover:opacity-80 flex items-center justify-center"
-              style={{
-                background: '#0F0E0D',
-                color: '#ffffff',
-                padding: '12px 24px',
-                textDecoration: 'none',
-                fontFamily: "'Inter', sans-serif",
-                fontWeight: 500,
-              }}
             >
               Get Started
-            </a>
-            <a
+            </Button>
+            <Button
+              variant="secondary"
               href={DEMO_BOOKING_URL}
-              className="text-sm rounded-lg transition-opacity hover:opacity-70 flex items-center justify-center"
-              style={{
-                border: '1px solid #0F0E0D',
-                color: '#0F0E0D',
-                padding: '12px 24px',
-                textDecoration: 'none',
-                background: 'transparent',
-                fontFamily: "'Inter', sans-serif",
-                fontWeight: 500,
-              }}
             >
               Book a Demo
-            </a>
+            </Button>
           </div>
 
         </div>

@@ -7,6 +7,7 @@ import Footer from '@/components/Footer'
 import ScrollAnimator from '@/components/ScrollAnimator'
 import CtaSection from '@/app/Test-Website/components/CtaSection'
 import { SIGN_IN_URL, DEMO_BOOKING_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 /* ─── Types ─── */
 
@@ -274,32 +275,23 @@ export default function RoiCalculatorPage() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
-            <a
+            <Button
+              tone="dark"
               href={SIGN_IN_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center rounded-full px-8 py-3 text-sm font-semibold transition-opacity hover:opacity-90"
-              style={{ background: '#ffffff', color: '#0F0E0D' }}
             >
               Try For Free
-            </a>
-            <a
+            </Button>
+            <Button
+              variant="secondary"
+              tone="dark"
               href={DEMO_BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center rounded-full px-8 py-3 text-sm font-semibold transition-colors"
-              style={{
-                background: 'rgba(255,255,255,0.1)',
-                backdropFilter: 'blur(12px)',
-                WebkitBackdropFilter: 'blur(12px)',
-                border: '1px solid rgba(255,255,255,0.2)',
-                color: '#ffffff',
-              }}
-              onMouseEnter={(e) => (e.currentTarget.style.background = 'rgba(255,255,255,0.15)')}
-              onMouseLeave={(e) => (e.currentTarget.style.background = 'rgba(255,255,255,0.1)')}
             >
               Book a Demo
-            </a>
+            </Button>
           </div>
         </div>
       </section>
@@ -789,15 +781,14 @@ export default function RoiCalculatorPage() {
 
               {/* CTA row */}
               <div className="flex flex-col sm:flex-row items-center gap-4">
-                <a
+                <Button
+                  tone="dark"
                   href={DEMO_BOOKING_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-lg px-6 py-3 font-bold text-sm transition-opacity hover:opacity-90"
-                  style={{ background: '#FFFFFF', color: '#0F0E0D' }}
                 >
                   See this live for your clinic &rsaquo;
-                </a>
+                </Button>
                 <span className="text-sm" style={{ color: 'rgba(255,255,255,0.4)' }}>
                   Free 30-min session. No obligation.
                 </span>

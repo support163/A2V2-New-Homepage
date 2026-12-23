@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { APP_URL, DEMO_BOOKING_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 interface CtaBannerProps {
   heading?: string
@@ -38,20 +39,19 @@ export default function CtaBanner({
             </p>
 
             <div className="mt-4 md:mt-8 flex flex-col sm:flex-row gap-3">
-              <a
+              <Button
                 href={`${APP_URL}/signin`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-white text-surface text-btn font-medium px-btn-x py-btn-y rounded-full hover:bg-gray-100 transition-colors text-center"
               >
                 Get Started
-              </a>
-              <a
+              </Button>
+              <Button
+                variant="secondary"
                 href={DEMO_BOOKING_URL}
-                className="border border-white text-white text-btn font-medium px-btn-x py-btn-y rounded-full hover:bg-white/10 transition-colors text-center"
               >
                 See a Demo
-              </a>
+              </Button>
             </div>
           </div>
 

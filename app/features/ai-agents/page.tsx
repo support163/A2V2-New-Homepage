@@ -13,23 +13,10 @@ import {
 import TestHomepage2Navbar from '@/components/TestHomepage2Navbar'
 import TestHomepage2Footer from '@/components/TestHomepage2Footer'
 import { DEMO_BOOKING_URL, SIGN_IN_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 const H = "'Helvetica Neue', Helvetica, Arial, sans-serif"
 const I = "'Inter', sans-serif"
-
-const btnBlack: React.CSSProperties = {
-  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-  background: '#0F0E0D', color: '#ffffff', fontSize: 14, fontWeight: 500,
-  fontFamily: I, padding: '10px 20px', borderRadius: 8, textDecoration: 'none',
-  letterSpacing: '-0.2px', transition: 'opacity 200ms ease',
-}
-
-const btnGhost: React.CSSProperties = {
-  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-  background: 'transparent', color: '#0F0E0D', fontSize: 14, fontWeight: 500,
-  fontFamily: I, padding: '10px 20px', borderRadius: 8, border: '1px solid #0F0E0D',
-  textDecoration: 'none', letterSpacing: '-0.2px', transition: 'opacity 200ms ease',
-}
 
 function FadeIn({ children, delay = 0, className = '', style = {} }: {
   children: React.ReactNode; delay?: number; className?: string; style?: React.CSSProperties
@@ -561,24 +548,19 @@ export default function AiAgentsPage() {
                   Build AI agents that speak in your clinic&apos;s voice, powered by leading models and grounded in your own knowledge. They answer patient questions and escalate anything clinical to your team. All inside HIPAA-compliant infrastructure.
                 </p>
                 <div style={{ display: 'flex', gap: 12, marginTop: 24, flexWrap: 'wrap' }}>
-                  <a
+                  <Button
                     href={DEMO_BOOKING_URL}
-                    style={btnBlack}
-                    onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-                    onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                   >
                     Book a Demo
-                  </a>
-                  <a
+                  </Button>
+                  <Button
+                    variant="secondary"
                     href={SIGN_IN_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    style={btnGhost}
-                    onMouseEnter={e => (e.currentTarget.style.opacity = '0.65')}
-                    onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                   >
                     Get Started
-                  </a>
+                  </Button>
                 </div>
               </div>
             </div>
@@ -797,24 +779,19 @@ export default function AiAgentsPage() {
                 Book a demo and we will show you AI agents and everything else A2V2 can do for your clinic.
               </p>
               <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-                <a
+                <Button
                   href={DEMO_BOOKING_URL}
-                  style={btnBlack}
-                  onMouseEnter={e => (e.currentTarget.style.opacity = '0.82')}
-                  onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                 >
                   Book a Demo
-                </a>
-                <a
+                </Button>
+                <Button
+                  variant="secondary"
                   href={SIGN_IN_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  style={btnGhost}
-                  onMouseEnter={e => (e.currentTarget.style.opacity = '0.65')}
-                  onMouseLeave={e => (e.currentTarget.style.opacity = '1')}
                 >
                   Get Started
-                </a>
+                </Button>
               </div>
             </div>
           </FadeIn>

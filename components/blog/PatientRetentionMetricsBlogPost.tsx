@@ -11,6 +11,7 @@ import TestHomepage2Navbar from '@/components/TestHomepage2Navbar'
 import TestHomepage2Footer from '@/components/TestHomepage2Footer'
 import { getRelatedPosts } from '@/lib/blog-posts'
 import { DEMO_BOOKING_URL, SIGN_IN_URL } from '@/lib/constants'
+import Button from '@/components/Button'
 
 const H = "'Helvetica Neue', Helvetica, Arial, sans-serif"
 const I = "'Inter', sans-serif"
@@ -674,37 +675,19 @@ export default function PatientRetentionMetricsBlogPost() {
               Book a demo and see how A2V2 tracks patients across their whole protocol.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <a
+              <Button
                 href={DEMO_BOOKING_URL}
-                style={{
-                  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                  background: '#0F0E0D', color: '#ffffff',
-                  fontSize: 14, fontWeight: 500, fontFamily: I,
-                  padding: '11px 24px', borderRadius: 8,
-                  textDecoration: 'none', transition: 'opacity 150ms',
-                }}
-                onMouseEnter={(e) => (e.currentTarget.style.opacity = '0.82')}
-                onMouseLeave={(e) => (e.currentTarget.style.opacity = '1')}
               >
                 Book a Demo
-              </a>
-              <a
+              </Button>
+              <Button
+                variant="secondary"
                 href={SIGN_IN_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{
-                  display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-                  background: 'transparent', color: '#0F0E0D',
-                  fontSize: 14, fontWeight: 500, fontFamily: I,
-                  padding: '11px 24px', borderRadius: 8,
-                  border: '1px solid #0F0E0D',
-                  textDecoration: 'none', transition: 'opacity 150ms',
-                }}
-                onMouseEnter={(e) => (e.currentTarget.style.opacity = '0.65')}
-                onMouseLeave={(e) => (e.currentTarget.style.opacity = '1')}
               >
                 Get Started
-              </a>
+              </Button>
             </div>
           </div>
         </div>

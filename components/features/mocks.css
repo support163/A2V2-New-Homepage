@@ -1,0 +1,90 @@
+/* Blood lab and prescription mockups. Scoped to .w1m like the homepage mockup CSS. */
+.w1m .fl-rows{display:flex;flex-direction:column;gap:8px;min-width:0}
+.w1m .fl-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:var(--gray);min-width:0}
+.w1m .fl-row b{display:block;font-size:14px;font-weight:600}
+.w1m .fl-row small{display:block;font-size:12.5px;color:var(--text3)}
+.w1m .fl-val{font-size:28px;font-weight:300;letter-spacing:-.03em;line-height:1.1;white-space:nowrap}
+.w1m .fl-val i{font-style:normal;font-size:13px;color:var(--text3);margin-left:3px;letter-spacing:0}
+.w1m .fl-side{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.w1m .fl-drop{display:flex;flex-direction:column;align-items:center;gap:6px;padding:28px 16px;border:1.5px dashed rgba(63,182,139,.7);border-radius:16px;background:var(--brandSoft);text-align:center;margin-bottom:16px}
+.w1m .fl-drop small{font-size:12.5px;color:var(--text2)}
+.w1m .fl-step{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px solid #ececf0;font-size:14px}
+.w1m .fl-dot{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex:none;border:1.5px solid #d2d2d7;color:#fff}
+.w1m .fl-dot.done{background:var(--brand);border-color:var(--brand)}
+.w1m .fl-dot.now{border-color:var(--brand);border-width:5px}
+.w1m .fl-progress{height:6px;border-radius:4px;background:#ececf0;overflow:hidden;margin-top:16px}
+.w1m .fl-progress i{display:block;height:100%;width:68%;background:var(--brand)}
+.w1m .fl-btn{font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:8px;border:1px solid #d9d9de;background:#fff;white-space:nowrap}
+.w1m .fl-btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.w1m .fl-chart{border-radius:16px;background:var(--gray);padding:16px;margin-bottom:12px}
+.w1m .fl-chart header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:10px}
+.w1m .fl-chart svg{display:block;width:100%;height:110px;overflow:visible}
+.w1m .fl-axis{display:flex;justify-content:space-between;font-size:12px;color:var(--text3);margin-top:8px}
+.w1m .fl-field{padding:12px 0;border-bottom:1px solid #ececf0}
+.w1m .fl-field small{display:block;font-size:12px;color:var(--text3)}
+.w1m .fl-search{display:flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid #e5e5ea;border-radius:14px;margin-bottom:12px;color:var(--text3);font-size:14px}
+.w1m .fl-msg{max-width:85%;padding:12px 16px;border-radius:18px 18px 18px 4px;background:var(--gray);font-size:14px;line-height:1.45;margin-bottom:10px}
+.w1m .fl-msg.me{margin-left:auto;border-radius:18px 18px 4px 18px;background:var(--brandSoft)}
+.w1m .fl-escalated{border:1px solid #f6cf8f;background:#fffaf2;border-radius:16px;padding:16px;margin-top:18px}
+@media (max-width:700px){
+  .w1m .fl-row{padding:12px}
+  .w1m .fl-val{font-size:22px}
+}
+
+/* Feature page heroes: two overlapping cards, both inside the image. Uses Outfit. */
+.w1m.fl-hero{position:absolute;inset:0;font-family:var(--w1-outfit),var(--font);letter-spacing:-.01em}
+.w1m .fl-paper{position:absolute;top:48px;left:48px;width:52%;min-width:220px;height:400px;overflow:hidden;background:#fff;border-radius:8px;padding:28px;box-shadow:0 16px 40px -16px rgba(0,0,0,.35)}
+.w1m .fl-paper h4{font-size:20px;font-weight:500;line-height:1.2}
+.w1m .fl-paper small{display:block;font-size:13px;color:var(--text3);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.w1m .fl-lines{margin-top:18px}
+.w1m .fl-lines div{height:22px;display:flex;align-items:center;padding:0 6px;margin-left:-6px;border-radius:5px}
+.w1m .fl-lines div.found{background:rgba(63,182,139,.18)}
+.w1m .fl-lines i{display:block;width:100%;height:6px;border-radius:3px;background:#e6e6ea}
+.w1m .fl-card{position:absolute;right:48px;bottom:48px;width:58%;min-width:310px;background:#fff;border-radius:20px;padding:24px;box-shadow:0 4px 12px rgba(0,0,0,.12),0 32px 64px -20px rgba(0,0,0,.5)}
+.w1m .fl-card-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;white-space:nowrap}
+.w1m .fl-card-h strong{font-size:17px;font-weight:500}
+.w1m .fl-item{display:flex;justify-content:space-between;align-items:center;gap:8px;height:48px;border-bottom:1px solid #ececf0;font-size:15px;white-space:nowrap}
+.w1m .fl-item-v{display:flex;align-items:center;gap:8px}
+.w1m .fl-item-v b{font-size:20px;font-weight:400}
+.w1m .fl-item-v i{font-style:normal;font-size:12px;color:var(--text3);margin-left:3px}
+.w1m .fl-actions{display:flex;gap:8px;margin-top:16px}
+.w1m .fl-actions span{font-size:13px;line-height:18px;font-weight:500;padding:6px 12px;border-radius:8px;border:1px solid #d9d9de;background:#fff;color:#08090a;white-space:nowrap}
+.w1m .fl-actions span.primary{background:#08090a;border-color:#08090a;color:#fff}
+@media (max-width:879px){
+  .w1m .fl-paper{top:20px;left:20px;width:64%;height:310px;padding:18px}
+  .w1m .fl-paper h4{font-size:17px}
+  .w1m .fl-lines{margin-top:12px}
+  .w1m .fl-lines div{height:15px}
+  .w1m .fl-card{right:20px;bottom:20px;width:82%;min-width:0;max-width:360px;padding:16px}
+  .w1m .fl-card-h strong{font-size:15px}
+  .w1m .fl-item{height:40px;font-size:14px}
+  .w1m .fl-item-v b{font-size:18px}
+  .w1m .fl-actions{margin-top:12px}
+}
+
+/* Prescriptions hero */
+.w1m .fl-list,.w1m .fl-sms{position:absolute;background:#fff;border-radius:20px}
+.w1m .fl-list{top:48px;left:48px;width:72%;min-width:340px;padding:24px;box-shadow:0 16px 40px -16px rgba(0,0,0,.35)}
+.w1m .fl-sms{right:48px;bottom:48px;width:56%;min-width:340px;padding:20px;box-shadow:0 4px 12px rgba(0,0,0,.12),0 32px 64px -20px rgba(0,0,0,.5)}
+.w1m .fl-head strong{display:block;font-size:17px;font-weight:500;line-height:22px}
+.w1m .fl-head small{display:block;font-size:13px;line-height:18px;color:var(--text3)}
+.w1m .fl-list .fl-head{margin-bottom:8px}
+.w1m .fl-med{display:flex;justify-content:space-between;align-items:center;gap:8px;height:62px;border-top:1px solid #ececf0;white-space:nowrap}
+.w1m .fl-med b{display:block;font-size:15px;font-weight:500;line-height:20px}
+.w1m .fl-med small{display:block;font-size:13px;line-height:18px;color:var(--text3)}
+.w1m .fl-bubble{width:fit-content;max-width:92%;margin-top:10px;padding:8px 14px;border-radius:16px 16px 16px 4px;background:var(--gray);font-size:14px;line-height:19px;text-wrap:pretty}
+.w1m .fl-bubble.reply{margin-left:auto;margin-top:8px;border-radius:16px 16px 4px 16px;background:#3fb68b;color:#fff;font-weight:500}
+.w1m .fl-sent{display:block;margin-top:8px;font-size:12px;line-height:16px;color:var(--text3);text-align:right}
+@media (min-width:880px){
+  .w1m .fl-sms .fl-bubble{margin-top:20px}
+  .w1m .fl-sms .fl-bubble.reply{margin-top:16px}
+  .w1m .fl-sms .fl-sent{margin-top:18px}
+}
+/* Below 880px the cards stack in the flow, so the image grows to fit them. */
+@media (max-width:879px){
+  .w1m.fl-hero-rx{position:relative;inset:auto;padding:16px}
+  .w1m .fl-list,.w1m .fl-sms{position:relative;inset:auto;min-width:0;padding:16px}
+  .w1m .fl-list{width:calc(100% - 8px);max-width:420px}
+  .w1m .fl-sms{width:calc(100% - 24px);max-width:360px;margin:-8px 0 0 auto}
+  .w1m .fl-med small{font-size:12px}
+}

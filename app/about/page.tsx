@@ -4,7 +4,7 @@ import AboutPageContent from '@/components/AboutPageContent'
 export const metadata: Metadata = {
   title: 'About A2V2.ai | HIPAA-Compliant AI for Clinics',
   description:
-    'A2V2 builds HIPAA-compliant AI that closes the gap between visits, automating the patient lifecycle so clinical teams can focus on care. Learn what we do and what we believe.',
+    'A2V2 builds HIPAA-compliant AI agents and patient portals for clinics, so patients stay supported between visits.',
   keywords:
     'about A2V2, HIPAA-compliant AI, healthcare AI company, patient lifecycle automation, longevity clinic software, functional medicine AI',
   alternates: {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'About A2V2.ai | HIPAA-Compliant AI for Clinics',
     description:
-      'A2V2 builds HIPAA-compliant AI that closes the gap between visits, automating the patient lifecycle so clinical teams can focus on care.',
+      'A2V2 builds HIPAA-compliant AI agents and patient portals for clinics, so patients stay supported between visits.',
     url: 'https://www.a2v2.ai/about',
     type: 'website',
     images: [{ url: 'https://www.a2v2.ai/images/og-healthcare.png' }],
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'About A2V2.ai | HIPAA-Compliant AI for Clinics',
     description:
-      'A2V2 builds HIPAA-compliant AI that closes the gap between visits, automating the patient lifecycle so clinical teams can focus on care.',
+      'A2V2 builds HIPAA-compliant AI agents and patient portals for clinics, so patients stay supported between visits.',
     images: ['https://www.a2v2.ai/images/og-healthcare.png'],
   },
 }
