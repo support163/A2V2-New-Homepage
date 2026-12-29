@@ -28,7 +28,7 @@ const faqItems = [
   },
   {
     q: 'How much revenue do clinics lose from poor adherence?',
-    a: 'Based on average protocol values, a 200-patient clinic with an estimated 73% drop-off could be losing over $2M annually. Improving adherence by 20 percentage points could recover over $1M. Based on our retention modeling, clinics implementing A2V2.ai could expect an estimated $420K–$850K in recoverable revenue in year one.',
+    a: 'Based on average protocol values, a 200-patient clinic with an estimated 73% drop-off could be losing over $2M annually. Improving adherence by 20 percentage points could recover over $1M.',
   },
 ]
 
@@ -477,17 +477,11 @@ export default function ProtocolAdherenceBlogPost() {
                   <li>Projected 35% drop-off rate — cut in half</li>
                   <li>Real-time compliance monitoring across all protocols</li>
                   <li>Up to 90% reduction in manual follow-up time</li>
-                  <li>An estimated $850K+ in recoverable revenue within 12 months</li>
-                  <li>Projected 67% reduction in appointment no-shows</li>
                   <li>Projected 40% increase in protocol completion rates</li>
                   <li>Zero additional staff required</li>
                 </ul>
               </div>
             </div>
-
-            <p>
-              Based on our retention modeling, an HRT practice implementing A2V2.ai could expect a projected 2x improvement in patient retention and an estimated $420,000 in additional annual revenue from patients who would have otherwise disappeared after their initial protocol.
-            </p>
 
             <p>
               See how A2V2.ai helps{' '}

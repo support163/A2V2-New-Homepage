@@ -41,7 +41,7 @@ const trustBarItems = [
   '100% HIPAA Compliant',
   'Works with your EHR and EMR data',
   'Estimated go-live in under 2 weeks',
-  'Trusted by Revitalized Health & leading HRT clinics',
+  'Trusted by leading HRT clinics',
 ]
 
 const problemCards = [
