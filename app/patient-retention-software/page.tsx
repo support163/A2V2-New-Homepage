@@ -59,7 +59,7 @@ const trustBarItems = [
   '100% HIPAA Compliant',
   'Works with your EHR and EMR data',
   'Estimated go-live in under 2 weeks',
-  'Trusted by PrevMed, Revitalized Health & leading clinics',
+  'Trusted by leading clinics',
 ]
 
 const problemCards = [
@@ -425,91 +425,6 @@ export default function PatientRetentionPage() {
                 </div>
               )
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* ── SOCIAL PROOF ── */}
-      <section className="bg-background py-8 md:py-section-y">
-        <div className="mx-auto max-w-[1280px] px-6 md:px-section-x">
-          <div data-animate="">
-            <h2 className="text-[24px] md:text-h2 font-bold text-text-primary">
-              Projected Results for Healthcare Clinics
-            </h2>
-          </div>
-
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-card-gap">
-            {/* PrevMed */}
-            <div data-animate="" style={{ transitionDelay: '100ms' }} className="rounded-2xl bg-[#F5F5F5] border border-gray-200 p-card-p flex flex-col">
-              <span className="text-gray-500 text-sm font-bold uppercase tracking-wide">
-                PrevMed
-              </span><span className="ml-2 text-xs font-medium text-gray-400 uppercase">Modeled Scenario</span>
-              <h3 className="mt-3 text-btn md:text-body-lg font-bold text-black">
-                Projected 3x Patient Engagement
-              </h3>
-              <div className="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">67%</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected reduction in no-shows</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">3x</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected patient engagement</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">2x</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected revenue growth</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">$850K</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Estimated recoverable revenue</p>
-                </div>
-              </div>
-              <div className="mt-6">
-                <a
-                  href="#"
-                  className="text-black text-btn font-medium hover:underline"
-                >
-                  See Projected Results &rarr;
-                </a>
-              </div>
-            </div>
-
-            {/* Revitalized Health */}
-            <div data-animate="" style={{ transitionDelay: '200ms' }} className="rounded-2xl bg-[#F5F5F5] border border-gray-200 p-card-p flex flex-col">
-              <span className="text-gray-500 text-sm font-bold uppercase tracking-wide">
-                Revitalized Health
-              </span><span className="ml-2 text-xs font-medium text-gray-400 uppercase">Modeled Scenario</span>
-              <h3 className="mt-3 text-btn md:text-body-lg font-bold text-black">
-                Projected 2x Patient Retention
-              </h3>
-              <div className="mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">2x</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected retention rate</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">Up to 40%</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected adherence increase</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">Up to 90%</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Comms can be automated</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">$420K</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Estimated additional revenue</p>
-                </div>
-              </div>
-              <div className="mt-6">
-                <a
-                  href="#"
-                  className="text-black text-btn font-medium hover:underline"
-                >
-                  See Projected Results &rarr;
-                </a>
-              </div>
-            </div>
           </div>
         </div>
       </section>

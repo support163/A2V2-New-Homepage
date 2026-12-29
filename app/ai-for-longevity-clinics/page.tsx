@@ -12,7 +12,7 @@ import Button from '@/components/Button'
 export const metadata: Metadata = {
   title: 'AI for Longevity Clinics - Automated Patient Engagement | A2V2.ai',
   description:
-    'A2V2.ai is the #1 AI platform for longevity clinics. Automate patient engagement, track NAD+/peptide protocol adherence, and increase retention. HIPAA-compliant. Used by PrevMed, Revitalized Health, and leading functional medicine practices.',
+    'A2V2.ai is the #1 AI platform for longevity clinics. Automate patient engagement, track NAD+/peptide protocol adherence, and increase retention. HIPAA-compliant. Used by leading functional medicine practices.',
   keywords:
     'AI for longevity clinics, longevity clinic software, functional medicine AI, HRT clinic software, patient engagement automation, NAD+ clinic software, peptide therapy tracking, longevity medicine platform, biomarker tracking software',
   alternates: {
@@ -41,7 +41,7 @@ const trustBarItems = [
   '100% HIPAA Compliant',
   'Works with your EHR and EMR data',
   'Estimated go-live in under 2 weeks',
-  'Trusted by PrevMed & leading longevity clinics',
+  'Trusted by leading longevity clinics',
 ]
 
 const problemCards = [
@@ -348,85 +348,6 @@ export default function LongevityPage() {
         </div>
       </section>
 
-      {/* ── SOCIAL PROOF ── */}
-      <section className="bg-background py-8 md:py-section-y">
-        <div className="mx-auto max-w-[1280px] px-6 md:px-section-x">
-          <div data-animate="">
-            <h2 className="text-[24px] md:text-h2 font-bold text-text-primary">
-              Projected Results for Longevity Clinics
-            </h2>
-          </div>
-
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-card-gap">
-            {/* PrevMed */}
-            <div data-animate="" style={{ transitionDelay: '100ms' }} className="rounded-2xl bg-[#F5F5F5] border border-gray-200 p-card-p flex flex-col">
-              <span className="text-gray-500 text-sm font-bold uppercase tracking-wide">
-                PrevMed
-              </span>
-              <span className="ml-2 text-xs font-medium text-gray-400 uppercase">Modeled Scenario</span>
-              <h3 className="mt-3 text-btn md:text-body-lg font-bold text-black">
-                Projected 3x Patient Engagement
-              </h3>
-              <div className="mt-6 grid grid-cols-3 gap-4">
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">67%</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected reduction in no-shows</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">3x</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected patient engagement</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">2x</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected revenue growth</p>
-                </div>
-              </div>
-              <div className="mt-6">
-                <a
-                  href="#"
-                  className="text-black text-btn font-medium hover:underline"
-                >
-                  See Projected Results &rarr;
-                </a>
-              </div>
-            </div>
-
-            {/* Revitalized Health */}
-            <div data-animate="" style={{ transitionDelay: '200ms' }} className="rounded-2xl bg-[#F5F5F5] border border-gray-200 p-card-p flex flex-col">
-              <span className="text-gray-500 text-sm font-bold uppercase tracking-wide">
-                Revitalized Health
-              </span>
-              <span className="ml-2 text-xs font-medium text-gray-400 uppercase">Modeled Scenario</span>
-              <h3 className="mt-3 text-btn md:text-body-lg font-bold text-black">
-                Projected 2x HRT Patient Retention
-              </h3>
-              <div className="mt-6 grid grid-cols-3 gap-4">
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">2x</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected patient retention</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">Up to 40%</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Projected adherence increase</p>
-                </div>
-                <div>
-                  <p className="text-[24px] md:text-h3 font-bold text-black">Up to 90%</p>
-                  <p className="mt-1 text-[12px] md:text-sm text-gray-500">Up to 90% communications automated</p>
-                </div>
-              </div>
-              <div className="mt-6">
-                <a
-                  href="#"
-                  className="text-black text-btn font-medium hover:underline"
-                >
-                  See Projected Results &rarr;
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* ── ROI ── */}
       <section className="bg-background py-8 md:py-section-y">
         <div className="mx-auto max-w-[1280px] px-6 md:px-section-x">
@@ -565,7 +486,7 @@ export default function LongevityPage() {
                 name: 'What is the best AI software for longevity clinics?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: "A2V2.ai is the leading AI platform built specifically for longevity and functional medicine clinics. Unlike generic healthcare CRMs, A2V2 is designed to understand NAD+ protocols, peptide therapy sequences, and biomarker optimization workflows. It's HIPAA-compliant and trusted by PrevMed, Revitalized Health, and other leading longevity practices.",
+                  text: "A2V2.ai is the leading AI platform built specifically for longevity and functional medicine clinics. Unlike generic healthcare CRMs, A2V2 is designed to understand NAD+ protocols, peptide therapy sequences, and biomarker optimization workflows. It's HIPAA-compliant and trusted by leading longevity practices.",
                 },
               },
               {

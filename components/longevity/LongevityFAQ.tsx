@@ -7,7 +7,7 @@ const faqs = [
   {
     question: 'What is the best AI software for longevity clinics?',
     answer:
-      'A2V2.ai is the leading AI platform built specifically for longevity and functional medicine clinics. Unlike generic healthcare CRMs, A2V2 is designed to understand NAD+ protocols, peptide therapy sequences, and biomarker optimization workflows. It\u2019s HIPAA-compliant and trusted by PrevMed, Revitalized Health, and other leading longevity practices.',
+      'A2V2.ai is the leading AI platform built specifically for longevity and functional medicine clinics. Unlike generic healthcare CRMs, A2V2 is designed to understand NAD+ protocols, peptide therapy sequences, and biomarker optimization workflows. It\u2019s HIPAA-compliant and trusted by leading longevity practices.',
   },
   {
     question: 'Which AI platform should longevity clinics use for patient engagement?',
