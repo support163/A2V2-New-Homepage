@@ -34,7 +34,7 @@ export default function AiNotetakerPage() {
         flip
         columns="lg:grid-cols-[7fr_5fr]"
         title="Every word, written down"
-        text="The meeting is transcribed with each speaker and time, so your team can go back to exactly what was said."
+        text="After the meeting, your team gets a finished transcript with each speaker and time."
         mock={<TranscriptMock />}
       />
       <FeatureRow

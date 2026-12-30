@@ -14,6 +14,7 @@ const PAGE = {
 const FAQS = [
   { question: 'What can we track?', answer: 'The health markers your protocols depend on, such as HbA1c, fasting glucose, or LDL.' },
   { question: 'Can we see past results?', answer: 'Yes. Each marker keeps its history, so you can see how it has changed from one result to the next.' },
+  { question: 'Who sets the ranges?', answer: "The ranges shown here are examples. Your providers decide how to interpret each patient's results." },
   { question: 'What is a trend insight?', answer: 'A short note to your care team that a marker is moving, such as rising across the last few results.' },
   { question: 'Does A2V2 diagnose patients?', answer: "No. A2V2 shows results, ranges, and changes. Clinical decisions are made by the clinic's providers." },
 ]

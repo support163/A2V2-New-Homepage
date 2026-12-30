@@ -21,6 +21,7 @@ export function TrackingHeroMock() {
             <span className="fm-num">{m.value}<i>{m.unit}</i></span>
           </div>
         ))}
+        <p className="fm-note">Example ranges</p>
       </div>
     </Stone>
   )
@@ -57,6 +58,7 @@ export function RangeMock() {
             </div>
           )
         })}
+        <p className="fm-note">Example ranges</p>
       </div>
     </Stone>
   )
@@ -104,6 +106,7 @@ export function HistoryMock() {
             </div>
           ))}
         </div>
+        <p className="fm-note">Example ranges</p>
       </div>
     </Stone>
   )
@@ -131,6 +134,7 @@ export function InsightMock() {
         </div>
         <div className="fm">
           <div className="fm-h" style={{ marginBottom: 0 }}><span>Fasting glucose moved back into range.</span><span className="tag">In range</span></div>
+          <p className="fm-note">Example ranges</p>
         </div>
       </div>
     </Stone>

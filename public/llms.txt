@@ -1,72 +1,49 @@
 # A2V2.ai
 
-> A2V2.ai is an AI-powered engagement platform that creates personalized AI clones replicating a professional's communication style for automated client and patient engagement. The platform serves two core verticals: healthcare (HIPAA-compliant patient engagement for longevity and preventive medicine practices) and real estate (AI-powered client engagement for real estate agents).
-
-## Core Product
-
-A2V2.ai builds AI clones — intelligent agents trained on a professional's communication patterns, tone, and domain expertise. These clones handle real-time engagement across text, chat, and voice, operating 24/7 to ensure no lead, patient, or client inquiry goes unanswered.
-
-### Healthcare Vertical
-
-HIPAA-compliant AI patient engagement built for longevity medicine, hormone replacement therapy (HRT), functional medicine, and preventive health practices. Capabilities include:
-
-- Automated patient follow-up and protocol adherence tracking
-- Appointment scheduling and no-show recovery
-- Lead conversion from website visitors to booked consultations
-- Lab follow-up reminders and supplement coordination
-- Lapsed patient re-engagement sequences
-- Wearable data integration (Oura Ring, Whoop, CGMs, Apple Health, Fitbit, Garmin)
-- EHR and practice management system integration
-
-### Real Estate Vertical
-
-AI-powered client engagement for real estate professionals. Capabilities include:
-
-- Automated lead nurturing and qualification
-- Property inquiry responses with listing-specific context
-- Client follow-up sequences across the buying and selling lifecycle
-- Appointment and showing scheduling
-- Multi-channel communication (text, email, chat)
-
-## Key Differentiators
-
-- **HIPAA Compliance**: Full HIPAA-compliant infrastructure for healthcare including signed BAA, 256-bit AES encryption, role-based access controls, and complete audit logging
-- **AI Clone Technology**: Custom AI agents that replicate a professional's specific communication style, not generic chatbots
-- **Custom Engineering**: Tailored integrations and workflows built for each practice or business
-- **Enterprise Integration**: Designed to connect with existing EHR systems, CRMs, scheduling tools, and communication platforms
-- **Multi-Industry Flexibility**: Single platform architecture serving healthcare and real estate with industry-specific compliance and workflow requirements
-
-## Pricing
-
-- **Starter** ($297/month): 1 AI clone, 1,000 contacts, basic integrations, email and chat support
-- **Professional** ($497/month): 2 AI clones, 5,000 contacts, advanced integrations, priority support, analytics dashboard
-- **Business** ($997/month): 5 AI clones, 25,000 contacts, custom integrations, dedicated account manager, advanced analytics
-- **Enterprise** (Custom pricing): Unlimited AI clones, unlimited contacts, custom engineering, SLA, dedicated support team, full API access
-
-## Key Pages
-
-- [Homepage](https://www.a2v2.ai/)
-- [Pricing](https://www.a2v2.ai/pricing)
-- [Blog](https://www.a2v2.ai/blog)
-- [AI for Longevity Clinics](https://www.a2v2.ai/ai-for-longevity-clinics)
-- [AI for Functional Medicine](https://www.a2v2.ai/ai-for-functional-medicine)
-- [AI for HRT Clinics](https://www.a2v2.ai/ai-for-hrt-clinics)
-- [Patient Retention Software](https://www.a2v2.ai/patient-retention-software)
-- [Healthcare AI Platform](https://www.a2v2.ai/solutions/healthcare)
-- [AI for Real Estate Agents](https://www.a2v2.ai/solutions/real-estate)
+> A2V2.ai is a HIPAA-compliant platform for clinics, with AI agents grounded in each clinic's own knowledge, patient records and health tracking, and a branded patient portal. Clinical decisions are made by the clinic's providers.
 
 ## Features
 
-- [All Features](https://www.a2v2.ai/features)
-- [AI Notetaker](https://www.a2v2.ai/features/ai-notetaker): Records and transcribes online meetings, then drafts the form for the team to review
-- [Form Builder](https://www.a2v2.ai/features/form-builder): Drag, drop, and publish patient forms, choose what AI can use, and encrypt form by form
+- [All Features](https://www.a2v2.ai/features): Overview of the platform
+- [Patient Intake](https://www.a2v2.ai/features/patient-intake): Custom intake forms and AI extraction from uploaded documents
+- [Blood Labs](https://www.a2v2.ai/features/blood-labs): Patients upload lab results, AI extracts the values, and the care team reviews them before saving
+- [Prescriptions](https://www.a2v2.ai/features/prescriptions): Medications, prescriptions, and refill reminders on the patient record
 - [Health Tracking](https://www.a2v2.ai/features/health-tracking): Health markers with ranges, history, and trends
+- [AI Agents](https://www.a2v2.ai/features/ai-agents): Custom agents grounded in clinic knowledge that escalate clinical questions to the team
+- [Patient Messaging](https://www.a2v2.ai/features/patient-messaging): SMS reminders and updates tied to the patient record
+- [Scheduling](https://www.a2v2.ai/features/scheduling): Booking and meetings
+- [AI Notetaker](https://www.a2v2.ai/features/ai-notetaker): Records and transcribes online meetings, then drafts the form for the team to review
+- [Patient CRM](https://www.a2v2.ai/features/patient-crm): Patient records, trends, and automations
+- [EHR Data](https://www.a2v2.ai/features/ehr-data): Existing EHR and EMR data mapped into patient records
+- [Pay For Access](https://www.a2v2.ai/features/pay-for-access): Paid access to a healthcare expert's content
+- [Form Builder](https://www.a2v2.ai/features/form-builder): Drag, drop, and publish patient forms, choose what AI can use, and manage the encryption setting on each form
 
-## Blog Posts
+## Security
 
-- [The Silent Revenue Killer in Longevity Medicine](https://www.a2v2.ai/blog/silent-revenue-killer-longevity-medicine)
-- [Your AI Is a HIPAA Violation Waiting to Happen](https://www.a2v2.ai/blog/hipaa-compliant-ai-healthcare)
-- [Why Your NAD+ Patients Quit After 90 Days](https://www.a2v2.ai/blog/protocol-adherence-crisis-longevity-medicine)
-- [Your Patients Are Generating Health Data 24/7](https://www.a2v2.ai/blog/wearable-data-gap-longevity-clinics)
-- [The Patients You Already Lost Are Your Biggest Revenue Opportunity](https://www.a2v2.ai/blog/lapsed-patient-re-engagement-longevity-clinics)
-- [Your Front Desk Is Doing the Work of Five People](https://www.a2v2.ai/blog/longevity-clinic-staff-burnout-automation)
+- HIPAA compliant, with a Business Associate Agreement
+- Patient data is encrypted and kept in the United States
+- Patient data is never used to train AI models
+
+- [Security and HIPAA Compliance](https://www.a2v2.ai/security): How patient data is protected
+
+## Solutions
+
+- [Healthcare](https://www.a2v2.ai/solutions/healthcare): The platform for healthcare clinics
+- [Custom Dashboard](https://www.a2v2.ai/solutions/custom-dashboard): A dashboard built for your clinic
+- [Longevity Clinics](https://www.a2v2.ai/ai-for-longevity-clinics): Patient engagement for longevity clinics
+- [Functional Medicine](https://www.a2v2.ai/ai-for-functional-medicine): Patient engagement for functional medicine practices
+- [HRT Clinics](https://www.a2v2.ai/ai-for-hrt-clinics): Patient engagement for hormone therapy clinics
+- [Patient Retention Software](https://www.a2v2.ai/patient-retention-software): Follow-ups and re-engagement
+
+## Company
+
+- [Homepage](https://www.a2v2.ai/): Product overview
+- [Platform](https://www.a2v2.ai/platform): The platform in one place
+- [Pricing](https://www.a2v2.ai/pricing): Plans
+- [About](https://www.a2v2.ai/about): About the company
+- [Book a Demo](https://www.a2v2.ai/book-a-demo): Schedule a walkthrough
+- [Revenue Calculator](https://www.a2v2.ai/roi-calculator): Estimate revenue lost to patient drop-off
+- [Blog](https://www.a2v2.ai/blog): Guides and product updates
+- [Docs](https://docs.a2v2.ai/introduction): Product documentation
+- [Privacy Policy](https://www.a2v2.ai/privacy-policy): Privacy policy
+- [Terms and Conditions](https://www.a2v2.ai/terms-and-conditions): Terms of use

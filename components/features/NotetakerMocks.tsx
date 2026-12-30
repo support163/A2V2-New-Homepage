@@ -14,15 +14,12 @@ export function NoteHeroMock() {
   return (
     <Stone at="30% 50%" priority>
       <div className="fm">
-        <div className="fm-h"><strong>Follow-up · John D.</strong><span className="fm-rec">Recording</span></div>
-        <div className="fm-tiles">
-          <div className="fm-tile"><b>DR</b>Dr. Reyes</div>
-          <div className="fm-tile"><b>JD</b>John D.</div>
-        </div>
-        <p className="fm-muted" style={{ margin: '14px 0 6px' }}>Live transcript</p>
-        {LINES.slice(0, 2).map(([time, who, text]) => (
+        <div className="fm-h"><strong>Follow-up · John D.</strong><span className="tag">Transcript ready</span></div>
+        <p className="fm-muted" style={{ marginBottom: 8 }}>Meeting ended · Tue 10:30 AM · Dr. Reyes</p>
+        {LINES.slice(0, 3).map(([time, who, text]) => (
           <div key={time} className="fm-line"><time>{time}</time><div><b>{who}</b>{text}</div></div>
         ))}
+        <div className="fm-row"><span className="fm-muted">Saved for your team</span><span className="fm-btn">Open transcript</span></div>
       </div>
     </Stone>
   )
@@ -32,11 +29,11 @@ export function TranscriptMock() {
   return (
     <Stone at="0% 30%">
       <div className="fm">
-        <div className="fm-h"><strong>Transcript</strong><span className="fm-muted">Northside Health · Tue 10:30 AM</span></div>
-        <div className="fm-search">Search this transcript</div>
+        <div className="fm-h"><strong>Finished transcript</strong><span className="fm-muted">Northside Health · Tue 10:30 AM</span></div>
         {LINES.map(([time, who, text]) => (
           <div key={time} className="fm-line"><time>{time}</time><div><b>{who}</b>{text}</div></div>
         ))}
+        <div className="fm-row"><span className="fm-muted">Saved for your team</span></div>
       </div>
     </Stone>
   )

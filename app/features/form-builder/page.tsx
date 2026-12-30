@@ -8,14 +8,14 @@ const PAGE = {
   name: 'Form Builder',
   title: 'Patient Form Builder for Clinics | A2V2.ai',
   description:
-    'Drag, drop, and publish patient forms. Choose which fields your AI can use, and turn on encryption form by form.',
+    'Drag, drop, and publish patient forms. Choose which fields your AI can use, and manage the encryption setting on each form.',
 }
 
 const FAQS = [
   { question: 'How do we build a form?', answer: 'Drag the fields you need into the form, put them in order, and publish it. No code is needed.' },
   { question: 'Which field types can we use?', answer: 'Text, number, date, dropdown, checkbox, radio, and more.' },
   { question: 'What does the AI Accessible switch do?', answer: 'It controls whether your AI can use a field. Leave it off for anything the AI should not use.' },
-  { question: 'Can we encrypt a form?', answer: 'Yes. Encryption is a switch on each form, so you can turn it on for the forms that collect sensitive details.' },
+  { question: 'Where do we manage form encryption?', answer: 'Manage the encryption setting on each form.' },
 ]
 
 export const metadata = featureMetadata(PAGE)
@@ -57,7 +57,7 @@ export default function FormBuilderPage() {
         columns="lg:grid-cols-2"
         align="start"
         title="Encryption, form by form"
-        text="Switch on encryption for the forms that collect sensitive details."
+        text="Manage the encryption setting on each form."
         mock={<EncryptionMock />}
       />
       <FeatureTail

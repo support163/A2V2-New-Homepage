@@ -1,4 +1,4 @@
-import { AlignLeft, Calendar, CheckSquare, ChevronDown, CircleDot, GripVertical, Hash, Lock, LockOpen } from 'lucide-react'
+import { AlignLeft, Calendar, CheckSquare, ChevronDown, CircleDot, FileText, GripVertical, Hash } from 'lucide-react'
 import Stone from './Stone'
 
 // Fictional demo data.
@@ -82,29 +82,26 @@ export function AccessMock() {
   )
 }
 
-const FORMS: [string, string, boolean][] = [
-  ['New patient intake', 'Contact details and goals', true],
-  ['Health history', 'Medications and allergies', true],
-  ['Visit feedback', 'Scheduling and front desk', false],
+const FORMS: [string, string][] = [
+  ['New patient intake', 'Contact details and goals'],
+  ['Health history', 'Medications and allergies'],
+  ['Visit feedback', 'Scheduling and front desk'],
 ]
 
 export function EncryptionMock() {
   return (
     <Stone at="35% 100%">
       <div className="fm">
-        <div className="fm-h"><strong>Your forms</strong><span className="fm-muted">Encryption</span></div>
-        {FORMS.map(([name, about, on]) => {
-          const Icon = on ? Lock : LockOpen
-          return (
-            <div key={name} className="fm-row">
-              <span style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
-                <Icon size={18} aria-hidden style={{ flex: 'none' }} />
-                <span>{name}<br /><span className="fm-muted">{about}</span></span>
-              </span>
-              <span role="img" aria-label={on ? 'Encryption on' : 'Encryption off'} className={on ? 'fm-sw' : 'fm-sw off'} />
-            </div>
-          )
-        })}
+        <div className="fm-h"><strong>Your forms</strong><span className="fm-muted">Encryption setting</span></div>
+        {FORMS.map(([name, about]) => (
+          <div key={name} className="fm-row">
+            <span style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+              <FileText size={18} aria-hidden style={{ flex: 'none' }} />
+              <span>{name}<br /><span className="fm-muted">{about}</span></span>
+            </span>
+            <span className="fm-btn">Manage</span>
+          </div>
+        ))}
       </div>
     </Stone>
   )
