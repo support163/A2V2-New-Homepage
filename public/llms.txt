@@ -55,6 +55,13 @@ AI-powered client engagement for real estate professionals. Capabilities include
 - [Healthcare AI Platform](https://www.a2v2.ai/solutions/healthcare)
 - [AI for Real Estate Agents](https://www.a2v2.ai/solutions/real-estate)
 
+## Features
+
+- [All Features](https://www.a2v2.ai/features)
+- [AI Notetaker](https://www.a2v2.ai/features/ai-notetaker): Records and transcribes online meetings, then drafts the form for the team to review
+- [Form Builder](https://www.a2v2.ai/features/form-builder): Drag, drop, and publish patient forms, choose what AI can use, and encrypt form by form
+- [Health Tracking](https://www.a2v2.ai/features/health-tracking): Health markers with ranges, history, and trends
+
 ## Blog Posts
 
 - [The Silent Revenue Killer in Longevity Medicine](https://www.a2v2.ai/blog/silent-revenue-killer-longevity-medicine)

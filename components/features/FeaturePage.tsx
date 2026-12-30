@@ -13,21 +13,17 @@ export type Faq = { question: string; answer: string }
 export type FeatureSection = { title: string; text: string; mock: ReactNode }
 export type RelatedLink = { href: string; title: string; text: string }
 
-/** Shared layout of the feature pages: hero, alternating sections, links, security, FAQ, CTA. */
-export default function FeaturePage({
-  title, subtitle, heroMock, splitHero = false, sections, related, faqs,
-}: {
+type HeroProps = {
   title: string
   subtitle: string
   heroMock: ReactNode
   /** Text and image side by side, instead of the image below the text. */
   splitHero?: boolean
-  sections: FeatureSection[]
-  related: RelatedLink[]
-  faqs: Faq[]
-}) {
+}
+
+export function FeatureHero({ title, subtitle, heroMock, splitHero = false }: HeroProps) {
   return (
-    <main style={{ background: '#ffffff', fontFamily: HELV }}>
+    <>
       {splitHero ? (
         <section>
           <div className={`${CONTAINER} pt-32 md:pt-40 pb-16 md:pb-24`}>
@@ -69,26 +65,14 @@ export default function FeaturePage({
         </div>
       </section>
       )}
+    </>
+  )
+}
 
-      {sections.map((s, i) => {
-        const flip = i % 2 === 1
-        return (
-          <section key={s.title}>
-            <Reveal>
-              <div className={`${CONTAINER} py-16 md:py-24`}>
-                <div className={`grid grid-cols-1 items-start gap-12 md:gap-16 ${flip ? 'md:grid-cols-[3fr_2fr]' : 'md:grid-cols-[2fr_3fr]'}`}>
-                  <div className={flip ? 'md:order-2' : ''}>
-                    <SectionHeading>{s.title}</SectionHeading>
-                    <Subtext>{s.text}</Subtext>
-                  </div>
-                  <div className={`min-w-0 ${flip ? 'md:order-1' : ''}`}>{s.mock}</div>
-                </div>
-              </div>
-            </Reveal>
-          </section>
-        )
-      })}
-
+/** Everything under the feature sections: links, security, FAQ, CTA, footer. */
+export function FeatureTail({ related, faqs }: { related: RelatedLink[]; faqs: Faq[] }) {
+  return (
+    <>
       <section>
         <div className={`${CONTAINER} py-16 md:py-24`}>
           <div className="grid grid-cols-1 md:grid-cols-2 border-y border-black/[0.08]">
@@ -139,6 +123,38 @@ export default function FeaturePage({
 
       <FinalCta />
       <TestHomepage2Footer />
+    </>
+  )
+}
+
+/** Shared layout of the feature pages: hero, alternating sections, links, security, FAQ, CTA. */
+export default function FeaturePage({
+  sections, related, faqs, ...hero
+}: HeroProps & { sections: FeatureSection[]; related: RelatedLink[]; faqs: Faq[] }) {
+  return (
+    <main style={{ background: '#ffffff', fontFamily: HELV }}>
+      <FeatureHero {...hero} />
+
+      {sections.map((s, i) => {
+        const flip = i % 2 === 1
+        return (
+          <section key={s.title}>
+            <Reveal>
+              <div className={`${CONTAINER} py-16 md:py-24`}>
+                <div className={`grid grid-cols-1 items-start gap-12 md:gap-16 ${flip ? 'md:grid-cols-[3fr_2fr]' : 'md:grid-cols-[2fr_3fr]'}`}>
+                  <div className={flip ? 'md:order-2' : ''}>
+                    <SectionHeading>{s.title}</SectionHeading>
+                    <Subtext>{s.text}</Subtext>
+                  </div>
+                  <div className={`min-w-0 ${flip ? 'md:order-1' : ''}`}>{s.mock}</div>
+                </div>
+              </div>
+            </Reveal>
+          </section>
+        )
+      })}
+
+      <FeatureTail related={related} faqs={faqs} />
     </main>
   )
 }

@@ -119,7 +119,7 @@ function FeaturedCard({ onSelect }: { onSelect: () => void }) {
     <Link
       href={FEATURED.href}
       onClick={onSelect}
-      className="block w-[270px] shrink-0 rounded-r-[19px] border-l border-[rgba(8,9,10,0.07)] p-6 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[#2563EB]"
+      className="block w-[270px] shrink-0 rounded-tr-[19px] border-l border-[rgba(8,9,10,0.07)] p-6 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[#2563EB]"
       style={{ backgroundImage: 'radial-gradient(rgba(8,9,10,0.07) 1px, transparent 1px)', backgroundSize: '12px 12px' }}
     >
       <span className="block text-[14px] leading-[20px] text-[#A0A0A0]">Featured guide</span>
@@ -281,6 +281,12 @@ export default function TestHomepage2Navbar() {
               <Column key={g.heading ?? id} group={g} onSelect={closeAll} />
             ))}
           </div>
+          {id === 'features' && (
+            <Link href="/features" onClick={closeAll} className={`mt-3 inline-flex items-center gap-1 rounded-[4px] px-2 py-2 text-[14px] font-medium text-[#08090a] ${FOCUS}`}>
+              View all features
+              <ChevronRight size={14} />
+            </Link>
+          )}
         </div>
       </div>
     )
@@ -300,13 +306,21 @@ export default function TestHomepage2Navbar() {
 
           <div className="hidden h-full items-center gap-1 min-[1100px]:flex">
             <Dropdown {...dropdownProps('features')} label="Features" wide>
-              <div className={`${PANEL} flex w-[min(1020px,calc(100vw-48px))]`}>
-                <div className="grid min-w-0 flex-1 grid-cols-3 gap-1 px-6 py-8">
-                  {FEATURE_GROUPS.map((g) => (
-                    <Column key={g.heading} group={g} onSelect={close} />
-                  ))}
+              <div className={`${PANEL} w-[min(1020px,calc(100vw-48px))]`}>
+                <div className="flex">
+                  <div className="grid min-w-0 flex-1 grid-cols-3 gap-1 px-6 py-8">
+                    {FEATURE_GROUPS.map((g) => (
+                      <Column key={g.heading} group={g} onSelect={close} />
+                    ))}
+                  </div>
+                  <FeaturedCard onSelect={close} />
                 </div>
-                <FeaturedCard onSelect={close} />
+                <div className="border-t border-[rgba(8,9,10,0.07)] px-6 py-3">
+                  <Link href="/features" onClick={close} className={`inline-flex items-center gap-1 rounded-[4px] px-2 py-1 text-[14px] font-medium text-[#08090a] hover:bg-[#F7F7F7] ${FOCUS}`}>
+                    View all features
+                    <ChevronRight size={14} />
+                  </Link>
+                </div>
               </div>
             </Dropdown>
             <Dropdown {...dropdownProps('solutions')} label="Solutions">

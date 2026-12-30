@@ -18,6 +18,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/about`,                            lastModified: '2026-07-07', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/security`,                         lastModified: '2026-06-17', changeFrequency: 'monthly', priority: 0.8 },
     // Features
+    { url: `${BASE}/features`, lastModified: '2026-12-30', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/features/ai-notetaker`, lastModified: '2026-12-30', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/features/form-builder`, lastModified: '2026-12-30', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${BASE}/features/health-tracking`, lastModified: '2026-12-30', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/features/patient-intake`,         lastModified: '2026-07-09', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/features/patient-crm`,            lastModified: '2026-07-09', changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/features/ai-agents`,              lastModified: '2026-07-09', changeFrequency: 'monthly', priority: 0.8 },
